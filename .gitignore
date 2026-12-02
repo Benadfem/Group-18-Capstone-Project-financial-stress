@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Large raw data: share via Google Drive instead of Git
+data/Train.csv
+data/Test.csv
