@@ -3,13 +3,7 @@
 Predict whether a mobile-money customer will experience **liquidity stress in the next 30 days**
 (`liquidity_stress_next_30d`, binary) from profile, six months of transaction behaviour, and balances.
 
-## Team
-| Role | Member | Notebook |
-|---|---|---|
-| EDA | Faith Amanze | `notebooks/01_eda.ipynb` |
-| Feature engineering | _TBD_ | `notebooks/02_features.ipynb` |
-| Modelling | _TBD_ | `notebooks/03_modelling.ipynb` |
-| Interpretation and report | _TBD_ | `notebooks/04_interpretation.ipynb` |
+
 
 ## Data
 Place `Train.csv` and `Test.csv` in `data/` (not committed because of size; get them from the team Drive).
